@@ -1,3 +1,5 @@
+"""Cron Job Confessions: one 140-character excuse (113 chars used)."""
+
 import os
 
 LINE = (
@@ -7,6 +9,7 @@ LINE = (
 
 
 def main():
+    assert 1 <= len(LINE) <= 140, len(LINE)
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(LINE + "\n")
